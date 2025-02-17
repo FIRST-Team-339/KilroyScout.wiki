@@ -1,4 +1,4 @@
-# Setting Up The Server
+# Setting up the Server
 ## Server Requirements
 A laptop capable of running a web server with nodejs and a nodejs package manager (pnpm preferred, but npm should work)
 ## Downloading Server
